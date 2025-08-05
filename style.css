@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background-color: #11998e; /* linear-gradient */
+    color: Green glow;
+    padding: 30px 0;
+    text-align: center;
+}
+
+section {
+    padding: 30px;Artificial 
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: #4CAF50;
+}
+
+.project, .certificate, .Education {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #eeeeee;
+    margin-top: 30px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #4CAF50;
+    object-fit: cover;
+}
